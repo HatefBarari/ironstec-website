@@ -1,0 +1,84 @@
+IRONSTEC — Proprietary License
+Copyright (c) 2026 Code1Sprint. All rights reserved.
+
+================================================================================
+IMPORTANT — READ BEFORE USING THIS SOFTWARE
+================================================================================
+
+This repository and all associated source code, assets, documentation, and
+derivative materials (collectively, the "Software") are the exclusive property
+of Code1Sprint unless otherwise stated.
+
+Website:  https://code1sprint.vercel.app/
+GitHub:   https://github.com/code1sprint
+
+--------------------------------------------------------------------------------
+1. GRANT OF RIGHTS
+--------------------------------------------------------------------------------
+
+NO rights are granted to any person or entity by default. You may NOT use,
+copy, modify, merge, publish, distribute, sublicense, sell, or otherwise
+exploit the Software, in whole or in part, without prior written permission
+from Code1Sprint (https://github.com/code1sprint).
+
+--------------------------------------------------------------------------------
+2. PERMISSION REQUIRED
+--------------------------------------------------------------------------------
+
+To obtain permission to use this Software for any purpose — including but not
+limited to personal projects, commercial products, client work, forks,
+redistribution, or public deployment — you MUST request and receive explicit
+written approval from Code1Sprint before any use.
+
+Contact Code1Sprint for permission via:
+  - Website: https://code1sprint.vercel.app/
+  - GitHub:  https://github.com/code1sprint
+
+Unauthorized use constitutes a violation of this license and applicable law.
+
+--------------------------------------------------------------------------------
+3. RESTRICTIONS
+--------------------------------------------------------------------------------
+
+Without written permission from Code1Sprint, you must NOT:
+
+  (a) Clone, fork, or mirror this repository for production use;
+  (b) Deploy the Software to any public or private hosting environment;
+  (c) Remove or alter copyright notices, branding, or attribution to Code1Sprint;
+  (d) Create derivative works based on the Software;
+  (e) Include the Software in any product, template marketplace, or SaaS offering.
+
+--------------------------------------------------------------------------------
+4. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+
+The Software may include open-source dependencies (e.g. React, Vite, Three.js)
+governed by their respective licenses. This license applies only to the
+IRONSTEC project code and assets owned or distributed by Code1Sprint. Use of
+third-party packages remains subject to their own license terms.
+
+--------------------------------------------------------------------------------
+5. DISCLAIMER
+--------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL CODE1SPRINT
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+6. TERMINATION
+--------------------------------------------------------------------------------
+
+Any permission granted by Code1Sprint may be revoked at any time. Upon
+revocation or breach of this license, you must immediately cease all use and
+destroy all copies of the Software in your possession.
+
+================================================================================
+
+For licensing inquiries:
+  - https://code1sprint.vercel.app/
+  - https://github.com/code1sprint
+
+================================================================================

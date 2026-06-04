@@ -1,0 +1,6 @@
+{
+  "name": "آیرونستک | سازه‌های فلزی و تجهیزات صنعتی",
+  "description": "سامانه مهندسی و ساخت سازه‌های فلزی صنعتی، سوله‌ها، جرثقیل‌های سقفی و مجهزترین کارخانجات ساخت آیرونستک",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
